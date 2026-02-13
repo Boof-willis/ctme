@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Systems Transition — Scope of Work</title>
+  <style>
+    :root {
+      --bg: #0a0e14;
+      --surface: #111922;
+      --border: #1e2d3d;
+      --text: #e4ecf4;
+      --muted: #7a8fa3;
+      --blue: #60a5fa;
+      --purple: #a78bfa;
+      --green: #6ee7b7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font: 14px/1.6 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
+
+    .logo { font-size: 12px; font-weight: 600; color: var(--blue); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 4px; }
+    .prepared { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+    h1 { font-size: 28px; font-weight: 700; line-height: 1.2; margin-bottom: 8px; }
+    .subtitle { color: var(--muted); font-size: 14px; margin-bottom: 32px; }
+
+    .phase { margin-bottom: 36px; }
+    .phase-header { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+    .phase-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+    .phase-title { font-size: 16px; font-weight: 700; }
+    .phase-meta { color: var(--muted); font-size: 12px; margin-left: 18px; margin-bottom: 10px; }
+
+    .p1 .phase-dot { background: var(--blue); }
+    .p1 .phase-title { color: var(--blue); }
+    .p2 .phase-dot { background: var(--purple); }
+    .p2 .phase-title { color: var(--purple); }
+    .p3 .phase-dot { background: var(--green); }
+    .p3 .phase-title { color: var(--green); }
+
+    ul { list-style: none; margin-left: 18px; border-left: 1px solid var(--border); padding-left: 16px; }
+    li { padding: 5px 0; color: var(--text); font-size: 13.5px; }
+    li span { color: var(--muted); }
+
+    .section-label { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; margin-top: 40px; }
+
+    .gov {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px;
+      margin-top: 10px;
+    }
+    .gov-item { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; }
+    .gov-label { font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+    .gov-value { font-size: 15px; font-weight: 700; }
+
+    .assumptions { margin-top: 10px; }
+    .assumptions li { color: var(--muted); font-size: 13px; }
+
+    .footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 12px; display: flex; justify-content: space-between; }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <div class="logo">Systems Transition Engagement</div>
+    <p class="prepared">Prepared by Spencer Roberts</p>
+    <h1>CRM & Systems Transition</h1>
+    <p class="subtitle">90-day engagement (up to 20 hrs/week). Transition CRM, automations, ad systems, and domain infrastructure from MoonTax into CTME.</p>
+
+    <section class="phase p1">
+      <div class="phase-header">
+        <div class="phase-dot"></div>
+        <div class="phase-title">Audit & Planning</div>
+      </div>
+      <div class="phase-meta">Weeks 1–2</div>
+      <ul>
+        <li>Audit CRM structure — pipelines, custom fields, opportunities, triggers</li>
+        <li>Inventory active automations — email, SMS, webhooks, internal alerts</li>
+        <li>Review pipeline stages, routing logic, and opportunity movement</li>
+        <li>Review Google & Meta ad accounts — campaigns, pixels, audiences, conversion setup</li>
+        <li>Review current domain structure and identify required redirect paths</li>
+      </ul>
+    </section>
+
+    <section class="phase p2">
+      <div class="phase-header">
+        <div class="phase-dot"></div>
+        <div class="phase-title">Migration</div>
+      </div>
+      <div class="phase-meta">Weeks 3–8</div>
+      <ul>
+        <li>Configure Trent's calendar, booking links, and availability sync <span>— priority</span></li>
+        <li>Configure Trent's lead routing, automations, and notifications <span>— priority</span></li>
+        <li>Coordinate with Keanu on contact export and data validation</li>
+        <li>Configure pipelines and opportunity stages in CTME</li>
+        <li>Configure remaining automations — reminders, internal alerts</li>
+        <li>Reconfigure webhooks and third-party integrations</li>
+        <li>Configure webhook integrations between Karbon and GHL</li>
+        <li>Transition campaign structure, tracking, and access controls</li>
+        <li>Validate gclid/fbclid capture, conversion reporting, and configure offline conversion events</li>
+        <li>Develop and implement 301 redirect mapping from moontax.com to CTME paths</li>
+      </ul>
+    </section>
+
+    <section class="phase p3">
+      <div class="phase-header">
+        <div class="phase-dot"></div>
+        <div class="phase-title">Stabilization</div>
+      </div>
+      <div class="phase-meta">Weeks 9–12</div>
+      <ul>
+        <li>Monitor form submissions, bookings, and pipeline movement weekly</li>
+        <li>Identify and resolve missed triggers or workflow issues</li>
+        <li>Monitor campaign performance during transition window</li>
+        <li>Compile system documentation and deliver handoff notes</li>
+      </ul>
+    </section>
+
+    <div class="section-label">Governance</div>
+    <div class="gov">
+      <div class="gov-item">
+        <div class="gov-label">Cadence</div>
+        <div class="gov-value">Weekly sync</div>
+      </div>
+      <div class="gov-item">
+        <div class="gov-label">Capacity</div>
+        <div class="gov-value">Up to 20 hrs/wk</div>
+      </div>
+      <div class="gov-item">
+        <div class="gov-label">Duration</div>
+        <div class="gov-value">90 days</div>
+      </div>
+      <div class="gov-item">
+        <div class="gov-label">End</div>
+        <div class="gov-value">Handoff at close</div>
+      </div>
+    </div>
+
+    <div class="section-label">Assumptions</div>
+    <ul class="assumptions">
+      <li>Client provides access to required tools and accounts</li>
+      <li>Client provides timely approvals where needed</li>
+      <li>Net-new builds outside transition scope are out of scope unless added in writing</li>
+      <li>Work subject to platform limitations and account permissions</li>
+    </ul>
+
+    <div class="footer">
+      <span>Prepared by Spencer Roberts</span>
+      <span>Confidential</span>
+    </div>
+
+  </div>
+</body>
+</html>
